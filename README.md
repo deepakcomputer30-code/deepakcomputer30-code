@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Deepak Kumar Tiwari 👋
 
-<!--
-**deepakcomputer30-code/deepakcomputer30-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer | Data Analyst → AI** | Building LLM-powered tools that turn data into decisions.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Voice AI agents and conversational assistants
+- RAG systems and LLM applications
+- Machine learning and data analysis with Python, SQL and PyTorch
+
+## Featured projects
+
+- **[AI Voice Counsellor](https://github.com/deepakcomputer30-code/ai-voice-counsellor)**: a voice agent that answers course questions, quotes fees, and books counsellor callbacks (Vapi, OpenAI, Python, Make.com)
+- **RAG Assistant**: coming soon
+
+## Tech stack
+
+Python · SQL · PyTorch · OpenAI · Vapi · Git
+
