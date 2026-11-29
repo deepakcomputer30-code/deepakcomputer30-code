@@ -11,8 +11,7 @@
 ## Featured projects
 
 - **[AI Voice Counsellor](https://github.com/deepakcomputer30-code/ai-voice-counsellor)**: a voice agent that answers course questions, quotes fees, and books counsellor callbacks (Vapi, OpenAI, Python, Make.com)
-- **RAG Assistant**: coming soon
-
+- **[RAG Assistant](https://github.com/deepakcomputer30-code/rag-assistant)**: answers questions from documents using retrieval-augmented generation (embeddings, ChromaDB, LLM)
 ## Tech stack
 
 Python · SQL · PyTorch · OpenAI · Vapi · Git
