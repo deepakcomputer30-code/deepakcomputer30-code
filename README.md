@@ -14,5 +14,4 @@
 - **[RAG Assistant](https://github.com/deepakcomputer30-code/rag-assistant)**: answers questions from documents using retrieval-augmented generation (embeddings, ChromaDB, LLM)
 ## Tech stack
 
-Python · SQL · PyTorch · OpenAI · Vapi · Git
-
+Python · SQL · PyTorch · Streamlit · ChromaDB · Sentence Transformers · Google Gemini · OpenAI · Vapi · Git
